@@ -1,28 +1,28 @@
 class Pub < Formula
   desc "Send, receive, browse and move messages on message brokers"
   homepage "https://hyteio.github.io/pub/"
-  version "1.2.0"
+  version "1.2.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/hyteio/pub/releases/download/v1.2.0/pub-v1.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "27cb6c6f809359c464606360f1f1cd81ec7a2ff40bf193e5bd9de7ed554d4fce"
+      url "https://github.com/hyteio/pub/releases/download/v1.2.1/pub-v1.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "78e0cbd2c11212b993f1eea114cb4b5bbb328d4ed4b8f6e0a7d4576c6028de5d"
     end
     on_intel do
-      url "https://github.com/hyteio/pub/releases/download/v1.2.0/pub-v1.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "261ab41b3bfd6db71eaf70ed42242d3eba0f9df19abb9f774c6816768300bee5"
+      url "https://github.com/hyteio/pub/releases/download/v1.2.1/pub-v1.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "730888c51cab5258abbbc591672e98d70d9f9ce8a6b47608e3424e6bf2923c60"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hyteio/pub/releases/download/v1.2.0/pub-v1.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5f1a26194de6871b9ecfc2fa7f893cf07127eba275623e37cb2d3615e7c67be0"
+      url "https://github.com/hyteio/pub/releases/download/v1.2.1/pub-v1.2.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2e09b4f7bd8240ff031d851f92e8c974e3d327d96afce580a5e23f381b35aa39"
     end
     on_intel do
-      url "https://github.com/hyteio/pub/releases/download/v1.2.0/pub-v1.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "909b557539dfe9fab9b9f4fe4ea6c7193c2b7a2efd30664f949d19cd4ccd3b18"
+      url "https://github.com/hyteio/pub/releases/download/v1.2.1/pub-v1.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e82f58c482427a2fcace36ea98cbbfb26d66c447ed60474e44110056b24de24c"
     end
   end
 
